@@ -8,6 +8,7 @@ cd "$(dirname "$0")/.."
 python -I scripts/make_og.py  # og 이미지(public/og, git 제외) 없는 것만 생성
 rm -rf out
 OPEN_WAVE=$WAVE SITE_URL=$URL npx next build
+ls content/blog/*.md >/dev/null 2>&1 || rm -rf ./out/blog   # 본 사이트에는 블로그 글이 없다 — 빈 /blog/ 를 내보내지 않는다(글은 scripts/deploy_blog.sh 서브도메인 빌드)
 grep -q "$URL" out/sitemap.xml || { echo "sitemap에 도메인이 없음"; exit 1; }
 python -I scripts/postbuild.py out   # lastmod·sitemap split·llms.txt
 # 열린 페이지가 쓰는 og 이미지만 남긴다 (안 열린 키워드 파일명 노출·용량 방지)

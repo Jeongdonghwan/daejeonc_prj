@@ -1,0 +1,3726 @@
+[
+ {
+  "keyword": "대전철거",
+  "volume": 6330,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거",
+  "volume": 4660,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거업체",
+  "volume": 4350,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원상복구",
+  "volume": 2670,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거지원금",
+  "volume": 2100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소상공인철거지원금",
+  "volume": 1870,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주철거",
+  "volume": 1760,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에어컨철거비용",
+  "volume": 1370,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "붙박이장철거비용",
+  "volume": 1340,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거지원금",
+  "volume": 1090,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "붙박이장철거",
+  "volume": 1000,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거비용",
+  "volume": 860,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강서구철거",
+  "volume": 800,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거비용지원",
+  "volume": 750,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구철거업체",
+  "volume": 710,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "간판철거비용",
+  "volume": 670,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거",
+  "volume": 650,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루철거",
+  "volume": 630,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택철거",
+  "volume": 630,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원철거업체",
+  "volume": 610,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거비용",
+  "volume": 560,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인테리어철거",
+  "volume": 550,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가원상복구",
+  "volume": 530,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전철거업체",
+  "volume": 480,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당철거",
+  "volume": 460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울철거",
+  "volume": 460,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남철거",
+  "volume": 440,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평철거업체",
+  "volume": 435,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕조철거비용",
+  "volume": 420,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포철거",
+  "volume": 420,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천에어컨철거",
+  "volume": 410,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실철거",
+  "volume": 400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "간판철거",
+  "volume": 400,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거견적",
+  "volume": 390,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용인철거업체",
+  "volume": 390,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포철거",
+  "volume": 390,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당철거업체",
+  "volume": 370,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구상가철거",
+  "volume": 370,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양철거",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남철거",
+  "volume": 360,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕조철거",
+  "volume": 340,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "데코타일철거",
+  "volume": 330,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안철거업체",
+  "volume": 330,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가벽철거비용",
+  "volume": 320,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "양평철거",
+  "volume": 320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구철거업체",
+  "volume": 320,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파철거",
+  "volume": 320,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강마루철거비용",
+  "volume": 310,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주철거",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시흥철거",
+  "volume": 300,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남철거업체",
+  "volume": 300,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구철거업체",
+  "volume": 300,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물철거",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥철거",
+  "volume": 290,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시골집철거비용",
+  "volume": 290,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천철거업체",
+  "volume": 290,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안산철거업체",
+  "volume": 290,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구철거업체",
+  "volume": 290,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택철거비용",
+  "volume": 280,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강동구철거",
+  "volume": 280,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부철거업체",
+  "volume": 280,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주철거업체",
+  "volume": 280,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "동탄철거업체",
+  "volume": 270,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도광주철거",
+  "volume": 270,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가원상복구비용",
+  "volume": 260,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "내력벽철거",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아산철거",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "냉장고장철거",
+  "volume": 260,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화마루철거비용",
+  "volume": 260,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "은평구철거업체",
+  "volume": 260,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가벽철거",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루철거비용",
+  "volume": 250,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광진구철거",
+  "volume": 250,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주철거업체",
+  "volume": 250,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주철거업체",
+  "volume": 250,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인테리어철거업체",
+  "volume": 240,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루철거기계",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "비내력벽철거",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남철거업체",
+  "volume": 240,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "충주철거",
+  "volume": 240,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강마루철거",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남철거업체",
+  "volume": 230,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "샤워부스철거",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구식당철거",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거면허",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경산철거",
+  "volume": 230,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구철거",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동작구철거",
+  "volume": 220,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대철거비용",
+  "volume": 210,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "도봉구철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안마루철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송파구철거",
+  "volume": 210,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인테리어철거비용",
+  "volume": 200,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "분당철거",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실철거비용",
+  "volume": 200,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산철거",
+  "volume": 200,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원철거업체",
+  "volume": 200,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물철거비용",
+  "volume": 190,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "중랑구철거",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "싱크대철거",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남구철거",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전상가철거",
+  "volume": 190,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산상가철거",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아트월철거",
+  "volume": 190,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택철거업체",
+  "volume": 180,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구폐업철거",
+  "volume": 180,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "군포철거",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노원구철거",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실욕조철거",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성북구철거",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포천철거",
+  "volume": 170,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실원상복구",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거업체순위",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울철거업체",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산철거",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시철거",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "데코타일철거비용",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "나무철거",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원주철거업체",
+  "volume": 150,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "여수철거",
+  "volume": 150,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실철거",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가구철거",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "중문철거",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실철거비용",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕실철거",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포철거업체",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트철거비용",
+  "volume": 140,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산철거",
+  "volume": 140,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전철거전문",
+  "volume": 135,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전원상복구",
+  "volume": 135,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독주택철거비용",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "관악구철거업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트가벽철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천철거업체",
+  "volume": 130,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거비지원",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거인력",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기광주철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주유소철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산식당철거",
+  "volume": 130,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "카페철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "타일철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강화마루철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성철거업체",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산철거업체",
+  "volume": 120,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트내력벽철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구원상복구",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동대문구철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍성철거",
+  "volume": 120,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장철거",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트철거업체",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가게철거비용",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "안양철거업체",
+  "volume": 110,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "마포구철거",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거지원",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시스템에어컨철거",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구사무실철거",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "현수막철거",
+  "volume": 110,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "내부철거",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산철거업체",
+  "volume": 100,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "텍스철거",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양산철거업체",
+  "volume": 100,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전마루철거",
+  "volume": 100,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "창원에어컨철거",
+  "volume": 100,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구건물철거",
+  "volume": 95,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거원상복구",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "학원철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실철거비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거전문업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당철거비용",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로구철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부분철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공간철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파주철거업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "잠실철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "고양시철거업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거일당",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가구철거업체",
+  "volume": 90,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로철거",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거장비",
+  "volume": 90,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거닷컴",
+  "volume": 85,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실철거업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거견적서",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "가게철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "소상공인철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빈집철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컨테이너철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구아파트철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥철거비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포구철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서대문구철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "타일철거비용",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "식세기철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진주철거업체",
+  "volume": 80,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전에어컨철거",
+  "volume": 80,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산에어컨철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "제천철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보령철거",
+  "volume": 80,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원에어컨철거",
+  "volume": 75,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원상복구업체",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원상복구비용",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "학원철거비용",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명철거업체",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "태원종합철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거비",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주방철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여주철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거폐기물",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "집철거비용",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "착한철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "붙박이장철거업체",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "판넬철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양천구철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대철거비용",
+  "volume": 70,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신발장철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "우레탄철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "용산구철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청라철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "침대철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공주철거",
+  "volume": 70,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성시철거업체",
+  "volume": 65,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "영주철거",
+  "volume": 65,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화재철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장철거비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "노래방철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천장철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명시철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부분철거비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거공사업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "사우나철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미용실철거비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "카페철거비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구리시철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "조적벽철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "데크철거비용",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "송도철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상물탱크철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "간판철거업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서초구철거업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다화단철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "미용실철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옷장철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당철거업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "스레트철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "세종시철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "비닐하우스철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산마루철거",
+  "volume": 60,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "충주철거업체",
+  "volume": 60,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "씽크대철거",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "병점철거",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영통철거",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안마의자철거",
+  "volume": 55,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물철거업체",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거전문",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "불법건축물철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트화단철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거원상복구",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "컨테이너철거비용",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽지철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "붙박이철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태양광철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽철거비용",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거용역",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기계식주차장철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "종로철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택상가철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트인테리어철거비용",
+  "volume": 50,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "에폭시바닥철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "남양주사무실철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "ubr욕실철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "검단철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐기물철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "음성철거",
+  "volume": 50,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "샷시철거",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창고철거비용",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "드레스룸철거",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이사철거",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "장판철거비용",
+  "volume": 45,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "하우스철거",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실철거리모델링",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주에어컨철거",
+  "volume": 45,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "무허가건물철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화단철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업원상복구",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "매장철거비용",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "강남사무실철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "시골집철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "데크철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "주택철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "병원철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "동두천철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "샌드위치판넬철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥타일철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에폭시철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빈집철거비용",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "콩자갈철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주상가철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거업체추천",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원마루철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "광주마루철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "집철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구에어컨철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거플랫폼",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영등포철거업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "에어컨실외기철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "구로구철거업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "냉난방기철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구간판철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "여수철거업체",
+  "volume": 40,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주상가철거",
+  "volume": 40,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가설건축물철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "방음부스철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거회사",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "보일러철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "오산철거업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "광명시철거업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "촌집철거비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장롱철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에어컨배관철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "강북구철거업체",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거일위대가",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "알파룸철거비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "전세집원상복구",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "쇼파철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가구철거비용",
+  "volume": 35,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안에어컨철거",
+  "volume": 35,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "매장철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원상복구철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실원상복구비용",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "콘크리트철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건축물철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "헬스장철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인테리어원상복구",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "점포철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실가벽철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "모델하우스철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트벽철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거작업",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거공사비용",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천상가철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "이천철거업체",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "육교철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천식당철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "유리철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "의정부시철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온돌마루철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "점포철거비",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "양주시철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구학원철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "장판철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "텍스철거비용",
+  "volume": 30,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "구조물철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공조기철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "물탱크철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "정화조철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성남시철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진해철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구붙박이장철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평당철거비",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "논산철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태안철거",
+  "volume": 30,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "공장철거업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "장농철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "벽철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "콘크리트철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥원상복구",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가정집철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거단가",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "샷시철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거문의",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "온돌마루철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "화단철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "농막철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루바닥철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영종도철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화환철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천시철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "음식점철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "집기철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거업체비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥철거업체",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "엘리베이터철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "노래방철거비용",
+  "volume": 25,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "서천철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "진천철거",
+  "volume": 25,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "둔산동철거",
+  "volume": 25,
+  "region": "둔산동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "탄방동상가철거",
+  "volume": 25,
+  "region": "탄방동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "탄방동원상복구",
+  "volume": 25,
+  "region": "탄방동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "창고철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원상복구공사",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가원상복구업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "pc방철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트인테리어철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "편의점철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "병원철거비용",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "홍대철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "어닝철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "성수동철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "김포상가철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "바닥재철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원주상가철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "디럭스타일철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "안성철거업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "덕양구철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "에스컬레이터철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가인테리어철거비용",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "원목마루철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인조잔디철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산아파트철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "마루철거업체",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거감리비용",
+  "volume": 20,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "배관철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "드라이비트철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "처인구철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원간판철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안상가철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산진구철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "해운대철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산간판철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "기름탱크철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산데코타일철거",
+  "volume": 20,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실원상복구업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "백화점철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "경기도철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "기계철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원룸철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건물원상복구",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서대문구철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "단독주택철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "점포철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "철거공사견적",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "매장철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "독서실철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실칸막이철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "포크레인철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가벽철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "식당원상복구",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "원상복구범위",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "칸막이철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가인테리어철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "리모델링철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가부분철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "당구장철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "학원원상복구",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "파티션철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트바닥철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "가건물철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트내부철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "위반건축물철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "건축물철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "ubr욕실철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "판교철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "자동문철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천철거공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "유리칸막이철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "사무실가벽철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "휀스철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "베란다철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가천장철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아파트천장철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화성철거공사",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가바닥철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "설비철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐가철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "스터디카페철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "변기철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철구조물철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서울간판철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원상가철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "빌라철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "조명철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "담벼락철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부천상가철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐업철거비",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택마루철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "인천마루철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산건물철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "화장실타일철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "평택에어컨철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "내력벽원상복구",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소상공인철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "냉동창고철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "옥상우레탄철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "욕조철거방수",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "철탑철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "하남시철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "콘크리트바닥철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "서산철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "울산인테리어철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "지붕철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "펜스철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "농가주택철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "수원붙박이장철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "일산상가철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "아산철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전폐업철거",
+  "volume": 15,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산사무실철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "덕트철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "창호철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "목욕탕굴뚝철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대구주택철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "송탄철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "영월철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "30평철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "34평철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "리모델링철거비용",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "상가철거견적",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "임대원상복구",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "폐기물철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "한옥철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "소파철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전간판철거",
+  "volume": 15,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "세종철거업체",
+  "volume": 15,
+  "region": "",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "대전붙박이장철거",
+  "volume": 15,
+  "region": "대전",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "금산철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "천안간판철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "춘천에어컨철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "청주시철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "부산인테리어철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "태성철거",
+  "volume": 15,
+  "region": "",
+  "track": "노출",
+  "status": "pending"
+ },
+ {
+  "keyword": "도마동철거",
+  "volume": 15,
+  "region": "도마동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "도마동철거업체",
+  "volume": 15,
+  "region": "도마동",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "신탄진철거",
+  "volume": 15,
+  "region": "신탄진",
+  "track": "클릭",
+  "status": "pending"
+ },
+ {
+  "keyword": "탄방동철거업체",
+  "volume": 15,
+  "region": "탄방동",
+  "track": "클릭",
+  "status": "pending"
+ }
+]

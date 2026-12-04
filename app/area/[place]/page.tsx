@@ -10,7 +10,7 @@ import { j } from '../../../lib/ko';
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return openPlaces().map((place) => ({ place }));
+  return openPlaces().slice(0, process.env.WEBBLOG ? 1 : undefined).map((place) => ({ place }));
 }
 const dec = (s: string) => { try { return decodeURIComponent(s); } catch { return s; } };
 

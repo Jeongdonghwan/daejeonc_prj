@@ -66,6 +66,20 @@ def render(bases, key, title, sub):
     im.save(OUT / f'{key}.jpg', 'JPEG', quality=80, optimize=True, progressive=True)
 
 
+def blog_posts():  # WEBBLOG=1 일 때만: content/webblog/*.md ('_' 시작·미래 날짜 제외 — lib/blog.ts 와 같은 규칙) → [(slug, title)]
+    import datetime, os, re
+    if not os.environ.get('WEBBLOG'): return []
+    today = os.environ.get('BUILD_DATE') or (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
+    out = []
+    for f in sorted((ROOT / 'content' / 'webblog').glob('[!_]*.md')):
+        head = f.read_text(encoding='utf-8').split(chr(10) + '---', 1)[0]
+        meta = dict(re.findall(r'^(\w+):\s*(.*?)\s*$', head, re.M))
+        date = meta.get('date') or meta.get('publishedAt') or ''
+        if meta.get('slug') and meta.get('title') and re.fullmatch(r'\d{4}-\d{2}-\d{2}', date) and date <= today:
+            out.append((meta['slug'], meta['title'].strip(chr(39) + chr(34))))
+    return out
+
+
 def main():
     force = '--force' in sys.argv
     OUT.mkdir(parents=True, exist_ok=True)
@@ -76,6 +90,8 @@ def main():
            '학원철거': '강의실 칸막이 · 방음 가벽', '공장철거': '설비 해체 · 고철 분리 반출', '폐업철거': '집기 정리 · 철거 · 원상복구'}
     jobs = [('home', f'대전 철거·원상복구 {BRAND}', '상가 · 식당 · 미용실 · 학원 · 공장 · 폐업'),
             ('area', '대전 지역별 철거·원상복구', '중구 · 서구 · 유성구 · 둔산 · 도안 · 노은')] +            [(f'area-{c}', f'{c} 철거·원상복구 안내', '상가 · 식당 · 미용실 · 학원 · 공장 · 완파') for c in places] +            [(p['slug'], p['kw'], sub[p['word']]) for p in pages]
+    bp = blog_posts()
+    jobs += ([('blog', '대전 철거·원상복구 블로그', '상가 · 식당 · 학원 · 공장 · 폐업 철거')] if bp else []) + [(f'blog-{s}', t, '대전 철거·원상복구 블로그') for s, t in bp]
     jobs = [j for j in jobs if force or not (OUT / f'{j[0]}.jpg').exists()]
     ph = json.loads((ROOT / 'data' / 'photos.json').read_text(encoding='utf-8'))['photos']
     tags = {c['img']: c['tags'] for c in ph}
