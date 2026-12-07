@@ -2,13 +2,22 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { OPEN_PAGES, PLACES, PHOTOS, openPlaces, placePages, placePath, pagePath, pageEncodedPath, inSitemap, Word } from '../lib/data';
 import { WORDS } from '../lib/words';
+import { getPosts, postPath, postEncodedPath, ogKey } from '../lib/blog';
 import { BRAND, CONTACT, PLACE_FACTS, shareMeta } from '../lib/site';
 import { faqJsonLd, itemListJsonLd } from '../lib/jsonld';
 import { Actions, IconArrow, JsonLd, PhoneBlock, PlaceLink, SectionHead } from '../components/Common';
 
 const HOME_TITLE = `${BRAND} | 대전 철거·상가철거·원상복구`;
 const HOME_DESC = `${BRAND} — 대전 상가·식당·공장·폐업 철거와 원상복구. 현장을 보고 범위를 정한 뒤 견적, 중구·서구·유성구 안내.`;
-export const metadata: Metadata = {
+// WEBBLOG=1(서브도메인 블로그) 빌드: 메인 첫 화면 + 바로 아래 최근 글. webblog_out.py 가 data-webblog-home 이 있는 index.html 만 남긴다
+const BH_TITLE = `${BRAND} 블로그 | 대전 철거·원상복구`;
+const BH_DESC = `${BRAND}가 쓰는 대전 철거 블로그입니다. 상가·식당·학원 철거와 원상복구, 폐업 정리 전에 알아 둘 내용을 정리합니다.`;
+export const metadata: Metadata = process.env.WEBBLOG ? {
+  title: BH_TITLE,
+  description: BH_DESC,
+  alternates: { canonical: '/', types: { 'application/rss+xml': '/rss.xml' } },
+  ...shareMeta('blog', `${BRAND} 블로그`, { title: BH_TITLE, description: BH_DESC, url: '/' }),
+} : {
   title: HOME_TITLE,
   description: HOME_DESC,
   alternates: { canonical: '/', types: { 'application/rss+xml': '/rss.xml' } },
@@ -28,7 +37,54 @@ const FAQ = [
 
 const FLOW = [['전화 상담', '현장 주소와 철거할 곳을 알려 주세요'], ['현장 확인', '뜯을 것과 남길 것을 정합니다'], ['범위별 견적', '현장을 본 뒤 안내합니다'], ['철거·정리', '원상복구까지 마무리합니다']];
 
+function BlogHome() {
+  const posts = getPosts();
+  const F = PLACE_FACTS;
+  return (
+    <main data-webblog-home>
+      <JsonLd data={itemListJsonLd(posts.slice(0, 30).map((p) => ({ name: p.title, path: postEncodedPath(p), image: `/og/${encodeURIComponent(ogKey(p))}.jpg` })))} />
+      <section className="hero hero-home">
+        <div className="wrap hero-grid">
+          <div className="hero-text">
+            <p className="eyebrow">{F.category || '철거'} · 대전광역시{F.hours ? ` · ${F.hours}` : ''}</p>
+            <h1><span><i>{BRAND} 블로그,</i></span><span><i>철거 전에 읽는 글</i></span></h1>
+            <p className="hero-lead">대전 상가·식당·학원 철거와 원상복구, 폐업 정리를 맡기기 전에 알아 둘 내용을 글로 정리합니다.</p>
+            <Actions />
+          </div>
+          <div className="hero-strip">
+            {PHOTOS.slice(0, 3).map((k, i) => (
+              <figure key={k.img} style={{ animationDelay: `${i * 120}ms` }}>
+                <img src={`/img/${k.img}.webp`} alt={`${BRAND} 대전 철거 ${k.scene}`} width={k.w} height={k.h} />
+                <figcaption>{k.scene}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+      <div className="hazard" aria-hidden="true" />
+      <div className="wrap content">
+        <section className="sec">
+          <SectionHead no="" title="최신 블로그" sub={`${posts.length}편 · 새 글이 위에 옵니다.`} />
+          <ol className="post-list">
+            {posts.slice(0, 20).map((p) => (
+              <li key={p.slug} data-reveal>
+                <Link href={postPath(p)}>
+                  <span className="meta">{p.publishedAt.replace(/-/g, '.')}</span>
+                  <h3>{p.title}</h3>
+                  <p>{p.description}</p>
+                </Link>
+              </li>
+            ))}
+          </ol>
+          <p data-reveal><Link href="/blog/" className="more">전체 글 보기 <IconArrow /></Link></p>
+        </section>
+      </div>
+    </main>
+  );
+}
+
 export default function Home() {
+  if (process.env.WEBBLOG) return <BlogHome />;
   const places = openPlaces();
   // 메인 캐러셀: 장소별 대표(수식어 없는) 페이지 (최대 30)
   const hubs = OPEN_PAGES.filter((p) => inSitemap(p) && p.mod === '').slice(0, 30);
