@@ -7,8 +7,8 @@ import { breadcrumbJsonLd, itemListJsonLd } from '../../lib/jsonld';
 import { Actions, IconArrow, JsonLd } from '../../components/Common';
 import { BRAND, shareMeta } from '../../lib/site';
 
-const TITLE = `대전 철거·원상복구 블로그 | ${BRAND}`;
-const DESC = `대전 상가·식당·학원 철거와 원상복구, 폐업 정리를 맡기기 전에 알아 둘 내용을 ${BRAND}가 글로 정리합니다.`;
+const TITLE = process.env.WEBBLOG ? '대전 중구·동구·대덕구·서구 상가철거·원상복구·폐업철거 | 새미래철거' : `대전 철거·원상복구 블로그 | ${BRAND}`;
+const DESC = process.env.WEBBLOG ? '대전 중구·동구·대덕구·서구·유성·둔산·도안 상가철거·원상복구·인테리어철거·폐업철거·철거업체 전체 글. 견적 범위와 순서, 새미래철거' : `대전 상가·식당·학원 철거와 원상복구, 폐업 정리를 맡기기 전에 알아 둘 내용을 ${BRAND}가 글로 정리합니다.`;
 export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
