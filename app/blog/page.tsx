@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getPosts, postPath, postEncodedPath } from '../../lib/blog';
+import { getPosts, postPath, postEncodedPath, ogKey } from '../../lib/blog';
 import { OPEN_PAGES, inSitemap, pagePath } from '../../lib/data';
 import { breadcrumbJsonLd, itemListJsonLd } from '../../lib/jsonld';
 import { Actions, IconArrow, JsonLd } from '../../components/Common';
@@ -28,7 +28,7 @@ export default function BlogIndex() {
       <JsonLd data={[
         breadcrumbJsonLd([{ name: '홈', path: '/' }, { name: '블로그', path: '/blog/' }]),
         itemListJsonLd(posts.length
-          ? posts.map((p) => ({ name: p.title, path: postEncodedPath(p) }))
+          ? posts.map((p) => ({ name: p.title, path: postEncodedPath(p), image: `/og/${encodeURIComponent(ogKey(p))}.jpg` }))
           : hubs.map((p) => ({ name: p.kw, path: `/${encodeURIComponent(p.slug)}/` }))),
       ]} />
       <div className="wrap content page-top">

@@ -10,8 +10,8 @@ import { Actions, IconArrow, JsonLd, PhoneBlock, PlaceLink, SectionHead } from '
 const HOME_TITLE = `${BRAND} | 대전 철거·상가철거·원상복구`;
 const HOME_DESC = `${BRAND} — 대전 상가·식당·공장·폐업 철거와 원상복구. 현장을 보고 범위를 정한 뒤 견적, 중구·서구·유성구 안내.`;
 // WEBBLOG=1(서브도메인 블로그) 빌드: 메인 첫 화면 + 바로 아래 최근 글. webblog_out.py 가 data-webblog-home 이 있는 index.html 만 남긴다
-const BH_TITLE = `${BRAND} 블로그 | 대전 철거·원상복구`;
-const BH_DESC = `${BRAND}가 쓰는 대전 철거 블로그입니다. 상가·식당·학원 철거와 원상복구, 폐업 정리 전에 알아 둘 내용을 정리합니다.`;
+const BH_TITLE = '대전·유성·서구·둔산·도안·노은 철거·철거업체·원상복구 | 새미래철거';
+const BH_DESC = '대전·유성·서구·둔산·도안·중구·동구·대덕구·노은 철거·철거업체·원상복구·상가철거·인테리어철거·식당철거·폐업철거. 상가 폐업 정리, 새미래철거';
 export const metadata: Metadata = process.env.WEBBLOG ? {
   title: BH_TITLE,
   description: BH_DESC,
@@ -64,7 +64,7 @@ function BlogHome() {
       <div className="hazard" aria-hidden="true" />
       <div className="wrap content">
         <section className="sec">
-          <SectionHead no="" title="최신 블로그" sub={`${posts.length}편 · 새 글이 위에 옵니다.`} />
+          <SectionHead no="01" title="최신 블로그" sub={`${posts.length}편 · 새 글이 위에 옵니다.`} />
           <ol className="post-list">
             {posts.slice(0, 20).map((p) => (
               <li key={p.slug} data-reveal>
